@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# C/C++ & Cython build artifacts
+build/
+dist/
+*.o
+*.so
+*.pyd
+*.dll
+utils/nearest_neighbors/lib/
+
+# Windows / WSL metadata
+*:Zone.Identifier
+*Zone.Identifier
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Training logs & checkpoints
+results/
+test/
+train_log*/
+*.ckpt*
